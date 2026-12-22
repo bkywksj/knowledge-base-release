@@ -1,23 +1,23 @@
 {
-  "version": "3.9.1",
-  "notes": "新增：笔记可另存为模板，模板日期变量支持自定义格式。\n修复：新功能提示每次启动都弹、无法关闭；Linux（Ubuntu + N 卡）界面卡顿缓解；macOS 输入框自动纠正与首字母大写；macOS 图标留边。",
-  "pub_date": "2026-12-21T13:36:14Z",
+  "version": "3.9.2",
+  "notes": "新增：AI 统计表格支持按年 / 月 / 日汇总和日期区间筛选，能直接回答「哪个月最多」。\n修复：Excel 日期显示成 46025 这类数字（已导入的表格在「数据集」里点「重新识别」）；DeepSeek 偶尔把工具调用标记当回答显示；纯图片扫描件点「用 OCR 识别导入」直接失败；全新安装时「新功能」与引导弹窗叠在一起。",
+  "pub_date": "2026-12-22T02:56:57Z",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://pub-9d9e6c0cb6934fb0a0c505e3c64f39b2.r2.dev/knowledge-base/v3.9.1/Knowledge.Base_3.9.1_x64-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRYnFxUU55WW1IYTNRalhLRnBRSjc5WitGY2lvWTRCYkRqcVNnaXl5bUpWc2VWWmNiNkJsQ2VKQkVUTzNKcWdMU0hud1Mwa2tLSWhrMzlobFRGQ3NpV0ZDUlFFalg1cWdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODYwMTEyCWZpbGU6S25vd2xlZGdlIEJhc2VfMy45LjFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjMuOS4xCnErdVdWV1d0RitQL0RwUnlrcCs3VXZKMEhUQW9weENwUHBaUXI1SXRwVnhiTVdmSE5aOWFJbUdYZkRDTXFOcU9GT2lPT1h5ai9ZUW80MUo3aUQwY0J3PT0K"
+      "url": "https://pub-9d9e6c0cb6934fb0a0c505e3c64f39b2.r2.dev/knowledge-base/v3.9.2/Knowledge.Base_3.9.2_x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRYnFxUU55WW1IYTkwOWdVdXVxamc3bFR1OVF6eExydmNtcFBzcjRIaGlzdnNueWFhUnMwUDhRaFlrd09uMHpRZjF4dVNseFFhRnh0M1lqUGZZamxmUmdiY0c5SEFqb1F3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTA3MDc4CWZpbGU6S25vd2xlZGdlIEJhc2VfMy45LjJfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjMuOS4yClloZEd0TkkrOW1kUzU2bWRLV1A1djVqVDRDYXBqUVp3MW5IajNBTStZT1VKZEJzT3BYckNKSEtHY0hYNGw0ZVRkbTF6b29lRFEzME8yZXE1V0Y2T0N3PT0K"
     },
     "darwin-aarch64": {
-      "url": "https://pub-9d9e6c0cb6934fb0a0c505e3c64f39b2.r2.dev/knowledge-base/v3.9.1/Knowledge.Base_aarch64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRYnFxUU55WW1IYTBUTUhuZE9JbWQvWCtRZFl2OWc1akJhbGh6Q1ZrYlMvNzZCNktDMDVEcXFPc1phVnBoZnF5UHRCVUc4bzZiVDBDVnlZYmtGWEt3L3lzcXNzbSs3eVFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODU4NzE3CWZpbGU6S25vd2xlZGdlIEJhc2UuYXBwLnRhci5negl2ZXJzaW9uOjMuOS4xClgzVkRTUFI1Z3ZiOTM5OTh5ODlXNVN5cmwyTFFQbkRFa2kycHdqdUUvR3dkRDljRE1KUFJZUzdpNzB3cGpvOW1qODRibEFqbDFad3NKd1ZnL3NTd0FRPT0K"
+      "url": "https://pub-9d9e6c0cb6934fb0a0c505e3c64f39b2.r2.dev/knowledge-base/v3.9.2/Knowledge.Base_aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRYnFxUU55WW1IYXhJeEprZDhuQWNPMTArZXhJcEFFT2NHaWZocmxVYWF5RlRZd1JKVjF4bnlqblVIYkx5RlhibURhK2owTm1tTHpvcVVRL3g1Ujl5NEJmTDRLNnRQQmdNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTA4MDE1CWZpbGU6S25vd2xlZGdlIEJhc2UuYXBwLnRhci5negl2ZXJzaW9uOjMuOS4yCnc2emY5ekxjZWJTU0crYm5rUnNmc2hLRmJGTmQybGRZNUNualIyMnl6T3VNYUVwdEg2Y1dacTFQbytjSHNSa3NuUm5aaDRxWVgyL1BPOG0vdE4wSkJRPT0K"
     },
     "darwin-x86_64": {
-      "url": "https://pub-9d9e6c0cb6934fb0a0c505e3c64f39b2.r2.dev/knowledge-base/v3.9.1/Knowledge.Base_x64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRYnFxUU55WW1IYTJmUllLV1NyT0ZCeldlSEQycGJQMm4xR1pWZWMyR29OYjhFSWNJNTU2aTM0MTVMV3liS08xcnRaQ3dJL1hlMGhueC9ITDhVcWVJZjNqekMrRmlhQkFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODU4Mzg0CWZpbGU6S25vd2xlZGdlIEJhc2UuYXBwLnRhci5negl2ZXJzaW9uOjMuOS4xCmdabnljRXBDVnB1RHV4bHpzelY2b3hPYkdpZGtWUDZuVmtaYUpMSkU0SHMzdzh4cnFmQ0dMcGpabmJzd0lFQmZhT2NHbDExUVlsOFhTenduQU5zYkR3PT0K"
+      "url": "https://pub-9d9e6c0cb6934fb0a0c505e3c64f39b2.r2.dev/knowledge-base/v3.9.2/Knowledge.Base_x64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRYnFxUU55WW1IYTYxOHFDcWk1NmQwVlhSWldNT2lRQXFmZEpSS3c3d0pxRVBvYUxMOEhRa2pVZzZqOEJpeG40SVF6c0J5bW85cDdUdnYxNjRqYlBUSDZCanhSa2c2OHdVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTA3NjQzCWZpbGU6S25vd2xlZGdlIEJhc2UuYXBwLnRhci5negl2ZXJzaW9uOjMuOS4yClIySDZmVTFja01JRW5LMkxWa1ZiWm1IY2UrNHNWbzU1NE0yd0w3bXVtVW9ZSEVyQS80Z0IvVjdWUTJQaXVQNVJaaVBiclhuSjlkNkFES1BDTThJYkJRPT0K"
     },
     "linux-x86_64": {
-      "url": "https://pub-9d9e6c0cb6934fb0a0c505e3c64f39b2.r2.dev/knowledge-base/v3.9.1/Knowledge.Base_3.9.1_amd64.AppImage.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRYnFxUU55WW1IYS9nVVFaUzZjZ1JERk5Xc0oydkZGY3pOeGtIZ0NkMnBvckczWW8ya0d6d0RNUHhJcFdVSlk0eW91cDFhTFlua0x4Q2NHZE40bWhnWVZ4cmVkTHQ4TUFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODU3OTkxCWZpbGU6S25vd2xlZGdlIEJhc2VfMy45LjFfYW1kNjQuQXBwSW1hZ2UudGFyLmd6CXZlcnNpb246My45LjEKWmVZbis3UUo3aGtBZUJ0Q3FXVmNLSC9KNW44WExzaFZzSEpmYTA3TU5aUVcvK2h3ZzZISm03aklFVTNnSklrajBGaldlYzhoLy92QnRuT0hJaUxHQ3c9PQo="
+      "url": "https://pub-9d9e6c0cb6934fb0a0c505e3c64f39b2.r2.dev/knowledge-base/v3.9.2/Knowledge.Base_3.9.2_amd64.AppImage.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRYnFxUU55WW1IYTg2eWoxUlR1MGtUODVHN3FueUYySmI0ZytYaDJTd01Bc3h4TUZKc0lXb0VMbHVDbTY1Y2lZMEVJc1dEaHVhVHZQbWRtZ2RSSmxIODZRUzRHNmNLcHdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTA3NDA1CWZpbGU6S25vd2xlZGdlIEJhc2VfMy45LjJfYW1kNjQuQXBwSW1hZ2UudGFyLmd6CXZlcnNpb246My45LjIKWXZWaG14VEJnUE8yVDRzZmdEZTFwdnM5UWJuUnNwMnNadXBlMXVJaWorVnQxdWFqQm82WkdPT0NCd3laeFRldmZZSnhCckJGUHVGZjdYcGxKaUFqQUE9PQo="
     }
   }
 }
