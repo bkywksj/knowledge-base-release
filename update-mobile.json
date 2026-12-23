@@ -1,6 +1,6 @@
 {
-  "version": "1.0.0",
-  "notes": "版本号满十进一：0.9.0 之后升为 1.0.0。\n• 文件夹单独同步：空文件夹、改名、删除、排序、颜色都能同步到其他设备\n• 选中文字后可一键放大 / 缩小字号（浮动工具栏 A↑ / A↓）\n• 修复同步后笔记的修改时间、创建时间变成同步时间（已受影响的笔记再同步一次自动恢复）\n• 修复待办的提前提醒不跟着同步、其他设备到点不弹窗\n\n文件夹同步和待办提醒同步需要各设备都升级（桌面端 v3.5.2）后生效。数据库 schema 升至 v73。签名与 0.9.0 一致，可直接覆盖升级。",
-  "pub_date": "2026-11-23T06:26:29Z",
-  "url": "https://github.com/bkywksj/knowledge-base-release/raw/main/releases/mobile-v1.0.0/Knowledge.Base_1.0.0_android-arm64.apk"
+  "version": "1.0.1",
+  "notes": "• 修复同一篇笔记在电脑和手机上都改过时同步会互相覆盖：现在会暂停同步这篇并提示选择保留哪一版\n• 修复一次选多张图片或视频插入时只剩最后一张\n• 修复双击图片看大图，大图一闪就关\n• 同步冲突处理弹窗改为居中显示，不再挡住状态栏\n\n签名与 1.0.0 一致，可直接覆盖升级。",
+  "pub_date": "2026-12-23T15:24:03Z",
+  "url": "https://github.com/bkywksj/knowledge-base-release/raw/main/releases/mobile-v1.0.1/Knowledge.Base_1.0.1_android-arm64.apk"
 }

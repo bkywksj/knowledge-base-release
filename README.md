@@ -2,15 +2,15 @@
 
 本地优先的知识库桌面应用（Tauri 2.x + React 19）的安装包与自动更新端点仓库。
 
-## 最新版本: v3.9.3
+## 最新版本: v3.9.4
 
 | 平台 | 下载链接 |
 |------|---------|
-| Windows x64 | [Knowledge.Base_3.9.3_x64-setup.exe](releases/v3.9.3/Knowledge.Base_3.9.3_x64-setup.exe) |
-| macOS Apple Silicon | [Knowledge.Base_3.9.3_aarch64.dmg](releases/v3.9.3/Knowledge.Base_3.9.3_aarch64.dmg) |
-| macOS Intel | [Knowledge.Base_3.9.3_x64.dmg](releases/v3.9.3/Knowledge.Base_3.9.3_x64.dmg) |
-| Linux x64 (deb) | [Knowledge.Base_3.9.3_amd64.deb](releases/v3.9.3/Knowledge.Base_3.9.3_amd64.deb) |
-| Linux x64 (AppImage) | [Knowledge.Base_3.9.3_amd64.AppImage](https://pub-9d9e6c0cb6934fb0a0c505e3c64f39b2.r2.dev/knowledge-base/v3.9.3/Knowledge.Base_3.9.3_amd64.AppImage)（R2 CDN，>100MB 未入 git） |
+| Windows x64 | [Knowledge.Base_3.9.4_x64-setup.exe](releases/v3.9.4/Knowledge.Base_3.9.4_x64-setup.exe) |
+| macOS Apple Silicon | [Knowledge.Base_3.9.4_aarch64.dmg](releases/v3.9.4/Knowledge.Base_3.9.4_aarch64.dmg) |
+| macOS Intel | [Knowledge.Base_3.9.4_x64.dmg](releases/v3.9.4/Knowledge.Base_3.9.4_x64.dmg) |
+| Linux x64 (deb) | [Knowledge.Base_3.9.4_amd64.deb](releases/v3.9.4/Knowledge.Base_3.9.4_amd64.deb) |
+| Linux x64 (AppImage) | [Knowledge.Base_3.9.4_amd64.AppImage](https://pub-9d9e6c0cb6934fb0a0c505e3c64f39b2.r2.dev/knowledge-base/v3.9.4/Knowledge.Base_3.9.4_amd64.AppImage)（R2 CDN，>100MB 未入 git） |
 
 > ⚠️ **v1.50.0 的 macOS 用户请升级**：v1.50.0 在 macOS 上打开笔记会卡死
 > （asset 协议跨平台差异导致 observer 死循环），v1.51.0 起已修复。
@@ -39,7 +39,8 @@ APK 用固定 keystore（`kb-release.jks`）正式签名，CI（`android.yml`，
 
 | 移动版本 | 下载 |
 |------|------|
-| **1.0.0** (2026-11-23) ⭐ | [Knowledge.Base_1.0.0_android-arm64.apk](https://pub-9d9e6c0cb6934fb0a0c505e3c64f39b2.r2.dev/knowledge-base/mobile-v1.0.0/Knowledge.Base_1.0.0_android-arm64.apk) ｜ [.aab](https://pub-9d9e6c0cb6934fb0a0c505e3c64f39b2.r2.dev/knowledge-base/mobile-v1.0.0/Knowledge.Base_1.0.0_android-arm64.aab) ｜ [R2 稳定链接（mobile-latest.apk）](https://pub-9d9e6c0cb6934fb0a0c505e3c64f39b2.r2.dev/knowledge-base/mobile-latest.apk) |
+| **1.0.1** (2026-12-23) ⭐ | [Knowledge.Base_1.0.1_android-arm64.apk](https://pub-9d9e6c0cb6934fb0a0c505e3c64f39b2.r2.dev/knowledge-base/mobile-v1.0.1/Knowledge.Base_1.0.1_android-arm64.apk) ｜ [.aab](https://pub-9d9e6c0cb6934fb0a0c505e3c64f39b2.r2.dev/knowledge-base/mobile-v1.0.1/Knowledge.Base_1.0.1_android-arm64.aab) ｜ [R2 稳定链接（mobile-latest.apk）](https://pub-9d9e6c0cb6934fb0a0c505e3c64f39b2.r2.dev/knowledge-base/mobile-latest.apk) |
+| 1.0.0 (2026-11-23) | [Knowledge.Base_1.0.0_android-arm64.apk](https://pub-9d9e6c0cb6934fb0a0c505e3c64f39b2.r2.dev/knowledge-base/mobile-v1.0.0/Knowledge.Base_1.0.0_android-arm64.apk) ｜ [.aab](https://pub-9d9e6c0cb6934fb0a0c505e3c64f39b2.r2.dev/knowledge-base/mobile-v1.0.0/Knowledge.Base_1.0.0_android-arm64.aab) |
 | 0.9.0 (2026-11-18) | [Knowledge.Base_0.9.0_android-arm64.apk](https://pub-9d9e6c0cb6934fb0a0c505e3c64f39b2.r2.dev/knowledge-base/mobile-v0.9.0/Knowledge.Base_0.9.0_android-arm64.apk) ｜ [.aab](https://pub-9d9e6c0cb6934fb0a0c505e3c64f39b2.r2.dev/knowledge-base/mobile-v0.9.0/Knowledge.Base_0.9.0_android-arm64.aab) |
 | 0.8.0 (2026-11-18) | [Knowledge.Base_0.8.0_android-arm64.apk](https://pub-9d9e6c0cb6934fb0a0c505e3c64f39b2.r2.dev/knowledge-base/mobile-v0.8.0/Knowledge.Base_0.8.0_android-arm64.apk) ｜ [.aab](https://pub-9d9e6c0cb6934fb0a0c505e3c64f39b2.r2.dev/knowledge-base/mobile-v0.8.0/Knowledge.Base_0.8.0_android-arm64.aab) |
 | 0.7.0 (2026-11-18) | [Knowledge.Base_0.7.0_android-arm64.apk](https://pub-9d9e6c0cb6934fb0a0c505e3c64f39b2.r2.dev/knowledge-base/mobile-v0.7.0/Knowledge.Base_0.7.0_android-arm64.apk) ｜ [.aab](https://pub-9d9e6c0cb6934fb0a0c505e3c64f39b2.r2.dev/knowledge-base/mobile-v0.7.0/Knowledge.Base_0.7.0_android-arm64.aab) |
@@ -55,6 +56,17 @@ APK 用固定 keystore（`kb-release.jks`）正式签名，CI（`android.yml`，
 > ⚠️ 同一条版本线的 APK 必须用同一个签名 keystore，否则「检查更新→装新 APK」会因签名不匹配失败（`INSTALL_FAILED_UPDATE_INCOMPATIBLE`，只能卸载重装）。
 
 ### 移动端版本历史
+
+#### mobile-v1.0.1 (2026-12-23)
+
+**同步冲突不再互相覆盖 + 图片插入修复**
+
+- 修复同一篇笔记在电脑和手机上都改过时，同步会互相覆盖；现在会暂停同步这篇并提示选择保留哪一版
+- 修复一次选多张图片或视频插入时，只剩最后一张
+- 修复双击图片看大图，大图一闪就关
+- 同步冲突处理弹窗改为居中显示，不再挡住状态栏
+
+签名 keystore 与 1.0.0 一致，可直接通过「检查更新」覆盖升级。
 
 #### mobile-v1.0.0 (2026-11-23)
 
@@ -206,6 +218,18 @@ APK 用固定 keystore（`kb-release.jks`）正式签名，CI（`android.yml`，
 独立 APK 可侧载，App 内「检查更新」自助升级（读 `update-mobile.json`）。功能覆盖：Markdown 编辑（源码 ↔ 渲染预览切换）/ 全文搜索 / 双向链接 / 标签 / 回收站 / AI 问答（含「针对当前笔记问 AI」）/ 闪卡复习 / 任务 / 闪念捕获 / 每日笔记热力图 / 相机扫码 / WebDAV 手动推拉 / 单文件导入 / 网页剪藏；跨设备配置分享（WebDAV 源 / AI 模型 / ASR 配置，可 PIN 加密 PBKDF2+AES-GCM-256）。kb-release.jks 正式签名，`android.yml` 自动构建。
 
 ## 版本历史
+
+### v3.9.4 (2026-12-23)
+
+**同步冲突不再互相覆盖 + 图片插入修复**
+
+修复
+- 同一篇笔记在电脑和手机上都改过时，同步会互相覆盖；现在会暂停同步这篇并提示选择保留哪一版。
+- 一次选多张图片或视频插入时，只剩最后一张。
+- 手机上双击图片看大图，大图一闪就关。
+
+其他
+- Windows 安装包启用新的代码签名证书。
 
 ### v3.9.3 (2026-12-22)
 
@@ -1463,20 +1487,22 @@ releases/
 │   └── ...
 ├── v3.9.2/
 │   └── ...
-└── v3.9.3/
-    ├── Knowledge.Base_3.9.3_x64-setup.exe         # Windows 安装包
-    ├── Knowledge.Base_3.9.3_x64-setup.exe.sig     # Windows 签名
-    ├── Knowledge.Base_3.9.3_x64-setup.nsis.zip    # Windows updater 压缩包
-    ├── Knowledge.Base_3.9.3_aarch64.dmg           # macOS ARM 安装镜像
-    ├── Knowledge.Base_3.9.3_x64.dmg               # macOS Intel 安装镜像
+├── v3.9.3/
+│   └── ...
+└── v3.9.4/
+    ├── Knowledge.Base_3.9.4_x64-setup.exe         # Windows 安装包
+    ├── Knowledge.Base_3.9.4_x64-setup.exe.sig     # Windows 签名
+    ├── Knowledge.Base_3.9.4_x64-setup.nsis.zip    # Windows updater 压缩包
+    ├── Knowledge.Base_3.9.4_aarch64.dmg           # macOS ARM 安装镜像
+    ├── Knowledge.Base_3.9.4_x64.dmg               # macOS Intel 安装镜像
     ├── Knowledge.Base_aarch64.app.tar.gz              # macOS ARM updater
     ├── Knowledge.Base_aarch64.app.tar.gz.sig          # macOS ARM updater 签名
     ├── Knowledge.Base_x64.app.tar.gz                  # macOS Intel updater
     ├── Knowledge.Base_x64.app.tar.gz.sig              # macOS Intel updater 签名
-    ├── Knowledge.Base_3.9.3_amd64.deb             # Linux Debian/Ubuntu 包
-    ├── Knowledge.Base_3.9.3_amd64.AppImage        # Linux 通用 AppImage（>100MB，仅 R2）
-    ├── Knowledge.Base_3.9.3_amd64.AppImage.tar.gz # Linux updater 压缩包（仅 R2）
-    └── Knowledge.Base_3.9.3_amd64.AppImage.tar.gz.sig # Linux updater 签名
+    ├── Knowledge.Base_3.9.4_amd64.deb             # Linux Debian/Ubuntu 包
+    ├── Knowledge.Base_3.9.4_amd64.AppImage        # Linux 通用 AppImage（>100MB，仅 R2）
+    ├── Knowledge.Base_3.9.4_amd64.AppImage.tar.gz # Linux updater 压缩包（仅 R2）
+    └── Knowledge.Base_3.9.4_amd64.AppImage.tar.gz.sig # Linux updater 签名
 
 update.json                                         # 自动更新元数据（GitHub 版）
 update-r2.json                                      # 自动更新元数据（R2 版，备档）

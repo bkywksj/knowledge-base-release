@@ -1,23 +1,23 @@
 {
-  "version": "3.9.3",
-  "notes": "修复：DeepSeek 有时把工具调用标记直接显示在回答里、工具没有执行，现在会照常执行并给出答案。",
-  "pub_date": "2026-12-22T06:55:38Z",
+  "version": "3.9.4",
+  "notes": "• 修复同一篇笔记在电脑和手机上都改过时同步会互相覆盖：现在会暂停同步这篇并提示选择保留哪一版\n• 修复一次选多张图片或视频插入时只剩最后一张\n• 修复手机上双击图片看大图，大图一闪就关\n• Windows 安装包启用新的代码签名证书",
+  "pub_date": "2026-12-23T15:50:41Z",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/bkywksj/knowledge-base-release/raw/main/releases/v3.9.3/Knowledge.Base_3.9.3_x64-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRYnFxUU55WW1IYTlRVWtONDBFUVhzL1FDTXVSTDN3dElLaEFxSDV5ZWluRm0wVzdaNjMxelZtR291OVE2RlZiNFJmM3l4emlyZlZYeTlQVGJqUjdCb3V1ZEd6MkpqR1FnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTIxNTI1CWZpbGU6S25vd2xlZGdlIEJhc2VfMy45LjNfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjMuOS4zCjRRMHc1WmpRcUxUTmZpWDNpQXIrbkZ3eENlNjZndFpWN2pMUkFoVmJlcThPRWZrMGpQNnFKQUYxNTVIVmIyUmhyNXorYkxlbWt2WFJWV0ZTeXBXM0N3PT0K"
+      "url": "https://github.com/bkywksj/knowledge-base-release/raw/main/releases/v3.9.4/Knowledge.Base_3.9.4_x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRYnFxUU55WW1IYTBuSDl0S1VmalBqaFZZSVg4THNFNGRsOTBiYjdSbDYyaXljb2VKNmo5ZkpYR1ZxaDhibHl5VFQ0aWVOTEJheWdVUnZ4c21mY1FoOFpTVGU5OEh0emdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDM4NTUwCWZpbGU6S25vd2xlZGdlIEJhc2VfMy45LjRfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjMuOS40CkNZYklrNW95MUJIV0t4b1o0dzRzbzdPMm1PZk1NeUpiRmxWdVNwcG5uNWllc2ttTW43M2F2SmhzNG0ycDBUU1dQTStuMlh6ZUI4NEVwb2FRb09wQ0NBPT0K"
     },
     "darwin-aarch64": {
-      "url": "https://github.com/bkywksj/knowledge-base-release/raw/main/releases/v3.9.3/Knowledge.Base_aarch64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRYnFxUU55WW1IYTlMYUU5QUgzalJ0V3FxRGs1T0hXNHhwdzFYSC95MU1OcytnZWo2YlI0N0JXcDNEeVloWVhoK202RW5uUFR4VVQ4UU91ZHhvTXpwanlmK2xLN0VXQndzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTIxNzkyCWZpbGU6S25vd2xlZGdlIEJhc2UuYXBwLnRhci5negl2ZXJzaW9uOjMuOS4zCkpDbXNheTlzSlA3dnVDaGNveXlrN2wwSHhMSlVQQmFWd09tbm4vQ2NGK1l5eWZCVW5FR3pITmRJU2xUK0d2VVJOU3J2N3J6VDFBTVNUbm5FQ214S0RnPT0K"
+      "url": "https://github.com/bkywksj/knowledge-base-release/raw/main/releases/v3.9.4/Knowledge.Base_aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRYnFxUU55WW1IYTBwSmJKU3RON0l6dloyZGdiM2xvRUFMMkVKSVZEZ1FMZ1JiYjhKNjRleEFycjBiTmFaYUx5SGxTaTVkeVAyK3VobWZvOUxVWjYvWFFhODRHWFlGSFFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDQwNTYzCWZpbGU6S25vd2xlZGdlIEJhc2UuYXBwLnRhci5negl2ZXJzaW9uOjMuOS40ClNnMk4xYUl2aFRiZ1k3bU5GMHhua1hMMktnUzVNd3ZYSTZtYzlxRXEyNVVBejNDWlRXbmRrbnk1YWtOaDFmZWZiaHFXVm9wMXBVYUhuYVBoM0lPbUN3PT0K"
     },
     "darwin-x86_64": {
-      "url": "https://github.com/bkywksj/knowledge-base-release/raw/main/releases/v3.9.3/Knowledge.Base_x64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRYnFxUU55WW1IYTZuNWFyMHNDYUozTFVNSmxPMTNDczVsMERsK2Rra2srOHR3WjZVd1krK2ZTMEFxWmVrMGZhU3o2MFJ3M1NPQlVzL01GdWNTOFg2L2dPTU5lZUlvdmc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTIxMzE4CWZpbGU6S25vd2xlZGdlIEJhc2UuYXBwLnRhci5negl2ZXJzaW9uOjMuOS4zCmptSVZCemQ3NVFNQVpmVDBZNGdoY1ovdFJLSWxsSDFXZ3BhcTM4SWxpV1A3c1gwTy9NNVRmcFgwUTNlc2QxTkx6M3owYllwZWxlV2VLeTZRWGo2Y0N3PT0K"
+      "url": "https://github.com/bkywksj/knowledge-base-release/raw/main/releases/v3.9.4/Knowledge.Base_x64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRYnFxUU55WW1IYXpuVDc1R3NRczl5S2hNQ2RhU0kwUC9yLzkvMjBFMmRRcTVib0NCaGNLT2cveDFUTnpLMGljaWlXaWpWTmg0eHp1K2hpVFpyWWt3emdhUEpRU0YwZHdjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDQwNTcxCWZpbGU6S25vd2xlZGdlIEJhc2UuYXBwLnRhci5negl2ZXJzaW9uOjMuOS40ClZ1MzMrOHdtNFR3Y2g2TFp4NEg0NzV5SW9hZ3dEVWJTcFlpV0RRL2RyY3JzTEFYS2ZIcDJOUllld0hhM25kWU9HRWxzeTFJNitJTnR3bnpsalpxWEN3PT0K"
     },
     "linux-x86_64": {
-      "url": "https://pub-9d9e6c0cb6934fb0a0c505e3c64f39b2.r2.dev/knowledge-base/v3.9.3/Knowledge.Base_3.9.3_amd64.AppImage.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRYnFxUU55WW1IYTZtcjFPZUI0a3VnQTd4NTFIK2lUbkxwck9HazZQb0F4dmJiWXVycFpqckNkQzRFQkZhM0tSUDBjTmJmOEpDMXQvWU83OW90SW0rVHNUYlVOdW5NRFFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTIwOTQ1CWZpbGU6S25vd2xlZGdlIEJhc2VfMy45LjNfYW1kNjQuQXBwSW1hZ2UudGFyLmd6CXZlcnNpb246My45LjMKM3VBWjVkOEJYQnRyZlBQMVZld3krYzJFRjJZQ09KYzZyWUxLWW5qdWVNTUNVeUZXOXUrcVhaTzVHRkZBSFhieStDMkY1cVplREhJT0hLbHZYNDFtQ0E9PQo="
+      "url": "https://pub-9d9e6c0cb6934fb0a0c505e3c64f39b2.r2.dev/knowledge-base/v3.9.4/Knowledge.Base_3.9.4_amd64.AppImage.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRYnFxUU55WW1IYTlkQmdtZmR3aXFOZWFnRG1iYlU1N0V6UnpFdTBIeWN0ZTlEdFRkRDZEOWwwQWZ5V0ZacVBiOG5yRHgzSDcyS1htbnFrUnhURHQzZmxENFF5VUdSeWdjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDM4NjY5CWZpbGU6S25vd2xlZGdlIEJhc2VfMy45LjRfYW1kNjQuQXBwSW1hZ2UudGFyLmd6CXZlcnNpb246My45LjQKSW9SY3pqQnRIeDZsQWdETU50cjI2TDlnWVhlUmU5OXVlYXY5alRzSG80QXJEZTUyaERKcHFiSldCeVlMdGVDamMraFNxSDNZdzd6a1NlMDBPaEx6Q3c9PQo="
     }
   }
 }
