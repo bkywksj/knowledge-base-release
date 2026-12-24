@@ -1,6 +1,6 @@
 {
-  "version": "1.0.1",
-  "notes": "• 修复同一篇笔记在电脑和手机上都改过时同步会互相覆盖：现在会暂停同步这篇并提示选择保留哪一版\n• 修复一次选多张图片或视频插入时只剩最后一张\n• 修复双击图片看大图，大图一闪就关\n• 同步冲突处理弹窗改为居中显示，不再挡住状态栏\n\n签名与 1.0.0 一致，可直接覆盖升级。",
-  "pub_date": "2026-12-23T15:24:03Z",
-  "url": "https://github.com/bkywksj/knowledge-base-release/raw/main/releases/mobile-v1.0.1/Knowledge.Base_1.0.1_android-arm64.apk"
+  "version": "1.0.2",
+  "notes": "• 编辑器支持文字颜色，「我的」页可调正文行距 / 段间距\n• 设置可以跟着多端同步，替换前逐项列出确认\n• AI 对话加入多端同步\n• 扫码添加同名的局域网源时自动区分，卡片显示地址\n• 笔记列表不再带正文，内存占用大幅下降\n• 修复从回收站恢复的笔记，同步后会被再删一次\n\n签名与之前一致，可直接覆盖升级。",
+  "pub_date": "2026-12-24T15:57:46Z",
+  "url": "https://github.com/bkywksj/knowledge-base-release/raw/main/releases/mobile-v1.0.2/Knowledge.Base_1.0.2_android-arm64.apk"
 }

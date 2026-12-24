@@ -2,15 +2,15 @@
 
 本地优先的知识库桌面应用（Tauri 2.x + React 19）的安装包与自动更新端点仓库。
 
-## 最新版本: v3.9.4
+## 最新版本: v3.9.5
 
 | 平台 | 下载链接 |
 |------|---------|
-| Windows x64 | [Knowledge.Base_3.9.4_x64-setup.exe](releases/v3.9.4/Knowledge.Base_3.9.4_x64-setup.exe) |
-| macOS Apple Silicon | [Knowledge.Base_3.9.4_aarch64.dmg](releases/v3.9.4/Knowledge.Base_3.9.4_aarch64.dmg) |
-| macOS Intel | [Knowledge.Base_3.9.4_x64.dmg](releases/v3.9.4/Knowledge.Base_3.9.4_x64.dmg) |
-| Linux x64 (deb) | [Knowledge.Base_3.9.4_amd64.deb](releases/v3.9.4/Knowledge.Base_3.9.4_amd64.deb) |
-| Linux x64 (AppImage) | [Knowledge.Base_3.9.4_amd64.AppImage](https://pub-9d9e6c0cb6934fb0a0c505e3c64f39b2.r2.dev/knowledge-base/v3.9.4/Knowledge.Base_3.9.4_amd64.AppImage)（R2 CDN，>100MB 未入 git） |
+| Windows x64 | [Knowledge.Base_3.9.5_x64-setup.exe](releases/v3.9.5/Knowledge.Base_3.9.5_x64-setup.exe) |
+| macOS Apple Silicon | [Knowledge.Base_3.9.5_aarch64.dmg](releases/v3.9.5/Knowledge.Base_3.9.5_aarch64.dmg) |
+| macOS Intel | [Knowledge.Base_3.9.4_x64.dmg](https://pub-9d9e6c0cb6934fb0a0c505e3c64f39b2.r2.dev/knowledge-base/v3.9.4/Knowledge.Base_3.9.4_x64.dmg)（3.9.5 的 Intel 包稍后补上） |
+| Linux x64 (deb) | [Knowledge.Base_3.9.5_amd64.deb](releases/v3.9.5/Knowledge.Base_3.9.5_amd64.deb) |
+| Linux x64 (AppImage) | [Knowledge.Base_3.9.5_amd64.AppImage](https://pub-9d9e6c0cb6934fb0a0c505e3c64f39b2.r2.dev/knowledge-base/v3.9.5/Knowledge.Base_3.9.5_amd64.AppImage)（R2 CDN，>100MB 未入 git） |
 
 > ⚠️ **v1.50.0 的 macOS 用户请升级**：v1.50.0 在 macOS 上打开笔记会卡死
 > （asset 协议跨平台差异导致 observer 死循环），v1.51.0 起已修复。
@@ -39,7 +39,8 @@ APK 用固定 keystore（`kb-release.jks`）正式签名，CI（`android.yml`，
 
 | 移动版本 | 下载 |
 |------|------|
-| **1.0.1** (2026-12-23) ⭐ | [Knowledge.Base_1.0.1_android-arm64.apk](https://pub-9d9e6c0cb6934fb0a0c505e3c64f39b2.r2.dev/knowledge-base/mobile-v1.0.1/Knowledge.Base_1.0.1_android-arm64.apk) ｜ [.aab](https://pub-9d9e6c0cb6934fb0a0c505e3c64f39b2.r2.dev/knowledge-base/mobile-v1.0.1/Knowledge.Base_1.0.1_android-arm64.aab) ｜ [R2 稳定链接（mobile-latest.apk）](https://pub-9d9e6c0cb6934fb0a0c505e3c64f39b2.r2.dev/knowledge-base/mobile-latest.apk) |
+| **1.0.2** (2026-12-24) ⭐ | [Knowledge.Base_1.0.2_android-arm64.apk](https://pub-9d9e6c0cb6934fb0a0c505e3c64f39b2.r2.dev/knowledge-base/mobile-v1.0.2/Knowledge.Base_1.0.2_android-arm64.apk) ｜ [.aab](https://pub-9d9e6c0cb6934fb0a0c505e3c64f39b2.r2.dev/knowledge-base/mobile-v1.0.2/Knowledge.Base_1.0.2_android-arm64.aab) ｜ [R2 稳定链接（mobile-latest.apk）](https://pub-9d9e6c0cb6934fb0a0c505e3c64f39b2.r2.dev/knowledge-base/mobile-latest.apk) |
+| 1.0.1 (2026-12-23) | [Knowledge.Base_1.0.1_android-arm64.apk](https://pub-9d9e6c0cb6934fb0a0c505e3c64f39b2.r2.dev/knowledge-base/mobile-v1.0.1/Knowledge.Base_1.0.1_android-arm64.apk) ｜ [.aab](https://pub-9d9e6c0cb6934fb0a0c505e3c64f39b2.r2.dev/knowledge-base/mobile-v1.0.1/Knowledge.Base_1.0.1_android-arm64.aab) |
 | 1.0.0 (2026-11-23) | [Knowledge.Base_1.0.0_android-arm64.apk](https://pub-9d9e6c0cb6934fb0a0c505e3c64f39b2.r2.dev/knowledge-base/mobile-v1.0.0/Knowledge.Base_1.0.0_android-arm64.apk) ｜ [.aab](https://pub-9d9e6c0cb6934fb0a0c505e3c64f39b2.r2.dev/knowledge-base/mobile-v1.0.0/Knowledge.Base_1.0.0_android-arm64.aab) |
 | 0.9.0 (2026-11-18) | [Knowledge.Base_0.9.0_android-arm64.apk](https://pub-9d9e6c0cb6934fb0a0c505e3c64f39b2.r2.dev/knowledge-base/mobile-v0.9.0/Knowledge.Base_0.9.0_android-arm64.apk) ｜ [.aab](https://pub-9d9e6c0cb6934fb0a0c505e3c64f39b2.r2.dev/knowledge-base/mobile-v0.9.0/Knowledge.Base_0.9.0_android-arm64.aab) |
 | 0.8.0 (2026-11-18) | [Knowledge.Base_0.8.0_android-arm64.apk](https://pub-9d9e6c0cb6934fb0a0c505e3c64f39b2.r2.dev/knowledge-base/mobile-v0.8.0/Knowledge.Base_0.8.0_android-arm64.apk) ｜ [.aab](https://pub-9d9e6c0cb6934fb0a0c505e3c64f39b2.r2.dev/knowledge-base/mobile-v0.8.0/Knowledge.Base_0.8.0_android-arm64.aab) |
@@ -56,6 +57,20 @@ APK 用固定 keystore（`kb-release.jks`）正式签名，CI（`android.yml`，
 > ⚠️ 同一条版本线的 APK 必须用同一个签名 keystore，否则「检查更新→装新 APK」会因签名不匹配失败（`INSTALL_FAILED_UPDATE_INCOMPATIBLE`，只能卸载重装）。
 
 ### 移动端版本历史
+
+#### mobile-v1.0.2 (2026-12-24)
+
+**设置与 AI 对话可多端同步 + 文字颜色与行距**
+
+- 新增编辑器文字颜色，「我的」页可调正文行距 / 段间距
+- 新增设置跟着多端同步（正文排版、AI 模型配置等可勾选），替换前逐项列出确认
+- 新增 AI 对话多端同步
+- 扫码添加同名的局域网源时自动区分，卡片显示地址；重扫同一台电脑会更新原来的源
+- 不再拉取电脑上临时打开的外部 .md
+- 笔记列表不再带正文，内存占用大幅下降
+- 修复从回收站恢复的笔记，同步后会被再删一次
+
+签名 keystore 与之前一致，可直接通过「检查更新」覆盖升级。
 
 #### mobile-v1.0.1 (2026-12-23)
 
@@ -218,6 +233,24 @@ APK 用固定 keystore（`kb-release.jks`）正式签名，CI（`android.yml`，
 独立 APK 可侧载，App 内「检查更新」自助升级（读 `update-mobile.json`）。功能覆盖：Markdown 编辑（源码 ↔ 渲染预览切换）/ 全文搜索 / 双向链接 / 标签 / 回收站 / AI 问答（含「针对当前笔记问 AI」）/ 闪卡复习 / 任务 / 闪念捕获 / 每日笔记热力图 / 相机扫码 / WebDAV 手动推拉 / 单文件导入 / 网页剪藏；跨设备配置分享（WebDAV 源 / AI 模型 / ASR 配置，可 PIN 加密 PBKDF2+AES-GCM-256）。kb-release.jks 正式签名，`android.yml` 自动构建。
 
 ## 版本历史
+
+### v3.9.5 (2026-12-24)
+
+**设置与 AI 对话可多端同步 + 内存大幅下降**
+
+新增
+- 设置可以跟着多端同步（正文排版、AI 模型配置、界面与编辑器、应用行为可分别勾选），替换本机设置前逐项列出确认。
+- AI 对话加入多端同步。
+- 电脑上能看到已配对的局域网设备，可移除。
+- 临时打开的外部 .md 默认不同步、不存历史版本（含其中的图片），可在「设置 → 同步备份」里打开。
+- 主窗口可贴靠半屏，窄窗口下布局不挤不叠。
+
+优化
+- 笔记树等列表不再带正文，内存占用大幅下降。
+- 界面加载不出来时显示原因，不再白屏。
+
+修复
+- 从回收站恢复的笔记，同步后会被再删一次。
 
 ### v3.9.4 (2026-12-23)
 
