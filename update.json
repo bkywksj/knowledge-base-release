@@ -1,7 +1,7 @@
 {
   "version": "3.9.5",
   "notes": "• 设置可以跟着多端同步，替换本机设置前逐项列出确认\n• AI 对话加入多端同步\n• 电脑上能看到已配对的局域网设备\n• 临时打开的外部 .md 默认不同步、不存历史版本，可在设置里打开\n• 主窗口可贴靠半屏\n• 笔记列表不再带正文，内存占用大幅下降\n• 界面加载不出来时显示原因，不再白屏\n• 修复从回收站恢复的笔记，同步后会被再删一次",
-  "pub_date": "2026-12-24T17:04:35Z",
+  "pub_date": "2026-12-24T18:59:38Z",
   "platforms": {
     "windows-x86_64": {
       "url": "https://github.com/bkywksj/knowledge-base-release/raw/main/releases/v3.9.5/Knowledge.Base_3.9.5_x64-setup.exe",
@@ -14,6 +14,10 @@
     "linux-x86_64": {
       "url": "https://pub-9d9e6c0cb6934fb0a0c505e3c64f39b2.r2.dev/knowledge-base/v3.9.5/Knowledge.Base_3.9.5_amd64.AppImage.tar.gz",
       "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRYnFxUU55WW1IYXp3UWhPVEJmVEZJTVBTeVM5RDMwV0tPUUFGUlh6WmxabVZQQldqK042d1REUW1oVi80VlFqNDBHY2NiNVB2bUxKVzZPc2RWT2dhZXp0YjAvVXBYaWdjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTI3NjM3CWZpbGU6S25vd2xlZGdlIEJhc2VfMy45LjVfYW1kNjQuQXBwSW1hZ2UudGFyLmd6CXZlcnNpb246My45LjUKRVFVSDZqVWxXLzdxdGIzMmVkeXozYUhLUkJpSENHMCt6ZkpMQ214ckV6aUp4N0lzaWU5Q09HRm95N2ZKQlk0NG9tL2Jtc0dJNGtvZVNvWWVTUWhQRHc9PQo="
+    },
+    "darwin-x86_64": {
+      "url": "https://github.com/bkywksj/knowledge-base-release/raw/main/releases/v3.9.5/Knowledge.Base_x64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRYnFxUU55WW1IYTFER0tkZnc3L0svUkJoMktiYXlPOEhuQnU2ME5iRzUvUC9nRGZFV0RaMFNrYzZmNDFhYzF6aWd4clRDZzIxZ0xXOFJ6a0M2SFdWSXArZTkycjV3QndRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTM4NjY0CWZpbGU6S25vd2xlZGdlIEJhc2UuYXBwLnRhci5negl2ZXJzaW9uOjMuOS41CjhZdWZ5ZDByUEpyV1lVYm1udkFLZFpVU3BlS3loUGdRL09aTTk1VXpNZU1Sb3orMXZLRFZoVmwzMU9sVWFLakZDcHhUQVBDRTVBRkV0a0ViRGNBekRRPT0K"
     }
   }
 }

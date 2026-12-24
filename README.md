@@ -8,7 +8,7 @@
 |------|---------|
 | Windows x64 | [Knowledge.Base_3.9.5_x64-setup.exe](releases/v3.9.5/Knowledge.Base_3.9.5_x64-setup.exe) |
 | macOS Apple Silicon | [Knowledge.Base_3.9.5_aarch64.dmg](releases/v3.9.5/Knowledge.Base_3.9.5_aarch64.dmg) |
-| macOS Intel | [Knowledge.Base_3.9.4_x64.dmg](https://pub-9d9e6c0cb6934fb0a0c505e3c64f39b2.r2.dev/knowledge-base/v3.9.4/Knowledge.Base_3.9.4_x64.dmg)（3.9.5 的 Intel 包稍后补上） |
+| macOS Intel | [Knowledge.Base_3.9.5_x64.dmg](releases/v3.9.5/Knowledge.Base_3.9.5_x64.dmg) |
 | Linux x64 (deb) | [Knowledge.Base_3.9.5_amd64.deb](releases/v3.9.5/Knowledge.Base_3.9.5_amd64.deb) |
 | Linux x64 (AppImage) | [Knowledge.Base_3.9.5_amd64.AppImage](https://pub-9d9e6c0cb6934fb0a0c505e3c64f39b2.r2.dev/knowledge-base/v3.9.5/Knowledge.Base_3.9.5_amd64.AppImage)（R2 CDN，>100MB 未入 git） |
 
